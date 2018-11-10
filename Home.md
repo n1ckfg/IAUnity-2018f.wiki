@@ -1,4 +1,6 @@
 Welcome to the IAUnity wiki!
 
-[[2018f Day 1]]
-
+<ul>
+<li>[[2018f Day 1]]</li>
+<li>[[2018f Day 2]]</li>
+</ul>
